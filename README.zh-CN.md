@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/KanadeK/sheetpilot-beacon/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/sheetpilot-beacon/actions/workflows/ci.yml)
 [![Security](https://github.com/KanadeK/sheetpilot-beacon/actions/workflows/security.yml/badge.svg)](https://github.com/KanadeK/sheetpilot-beacon/actions/workflows/security.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-0f766e.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/KanadeK/sheetpilot-beacon)](https://github.com/KanadeK/sheetpilot-beacon/releases)
 
 **离线审计 Excel 公式风险、依赖关系和版本漂移。**
@@ -300,4 +300,4 @@ v0.1.0 不能。接受的格式是 `.xlsx`，分析器只读取公式文本，�
 
 ## 许可证
 
-[MIT](LICENSE)。三个合成样例工作簿及生成的样例报告采用相同许可证。
+[MITNC-1.0](LICENSE)。三个合成样例工作簿及生成的样例报告采用相同许可证。

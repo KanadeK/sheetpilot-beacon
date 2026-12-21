@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/KanadeK/sheetpilot-beacon/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/sheetpilot-beacon/actions/workflows/ci.yml)
 [![Security](https://github.com/KanadeK/sheetpilot-beacon/actions/workflows/security.yml/badge.svg)](https://github.com/KanadeK/sheetpilot-beacon/actions/workflows/security.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-0f766e.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/KanadeK/sheetpilot-beacon)](https://github.com/KanadeK/sheetpilot-beacon/releases)
 
 **Offline Excel formula-risk, dependency, and drift auditing.**
@@ -333,5 +333,5 @@ text without running Excel, macros, or a calculation engine.
 
 ## License
 
-[MIT](LICENSE). The three synthetic sample workbooks and generated sample
+[MITNC-1.0](LICENSE). The three synthetic sample workbooks and generated sample
 reports are covered by the same license.
